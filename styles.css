@@ -384,11 +384,11 @@ h4 {
 }
 
 .brand-mark__emblem--official {
-  object-fit: contain;
-  background: #ffffff;
+  object-fit: cover;
+  background: #e3ffc2;
   border-radius: 14px;
-  padding: 3px;
-  border: 1px solid var(--border);
+  padding: 0;
+  border: 1px solid rgba(15, 61, 46, 0.14);
   box-shadow: var(--shadow-xs);
 }
 
