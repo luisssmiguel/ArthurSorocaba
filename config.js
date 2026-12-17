@@ -10,13 +10,14 @@ window.CASA_ARTHUR_CONFIG = {
     nomeCurto: "Casa Arthur Sorocaba",
     razaoSocial: "Associação Beneficente Casa Arthur Sorocaba",
     cnpj: "62.630.051/0001-54",
-    fundacao: "5 de novembro de 2026",
+    cmdca: "Registro CMDCA nº 226",
+    fundacao: "Novembro de 2026 (04/11/2026)",
     endereco: "Rua Lima, 88 — Jardim América, Sorocaba - SP",
     cep: "18046-700",
     horario: "Segunda a sexta-feira, das 8h às 16h",
     whatsappNumero: "5515991000270",
     whatsappFormatado: "(15) 99100-0270",
-    email: "", // Opcional: preencha quando houver e-mail institucional oficial (ex: "contato@casaarthursorocaba.org.br")
+    email: "", // Opcional: preencha quando houver e-mail institucional oficial
     instagramCasa: "https://www.instagram.com/casaarthursorocaba/",
     instagramCasaHandle: "@casaarthursorocaba",
     instagramCampanha: "https://www.instagram.com/arthursorocaba/",
@@ -27,17 +28,12 @@ window.CASA_ARTHUR_CONFIG = {
 
   /**
    * DADOS DE DOAÇÃO OFICIAL DA ASSOCIAÇÃO (SEPARADOS DA CAMPANHA INDIVIDUAL DO ARTHUR)
-   * ----------------------------------------------------------------------------------
-   * IMPORTANTE: Deixe `chavePix` vazia ("") enquanto a chave oficial da Associação
-   * não for inserida pela diretoria. Enquanto estiver vazia, o botão de doação
-   * orientará o doador com segurança para confirmar a chave oficial no WhatsApp
-   * (15) 99100-0270, evitando qualquer risco de erro ou golpe.
    */
   doacao: {
-    chavePix: "", // Exemplo: "62.630.051/0001-54" (preencher somente após confirmação oficial da diretoria)
+    chavePix: "", // Preencha somente após confirmação oficial da diretoria
     tipoChavePix: "CNPJ",
     titularConta: "Associação Beneficente Casa Arthur Sorocaba",
-    banco: "", // Exemplo: "Banco do Brasil / Sicredi / Itaú"
+    banco: "",
     agencia: "",
     conta: "",
     opcoesValores: [
@@ -66,10 +62,17 @@ window.CASA_ARTHUR_CONFIG = {
 
   /**
    * DOCUMENTOS DE TRANSPARÊNCIA
-   * Substitua `url` por links públicos gratuitos (ex: Google Drive em modo visualização
-   * ou arquivos PDF colocados na pasta /documentos do próprio site).
    */
   transparencia: [
+    {
+      id: "cmdca",
+      titulo: "Registro CMDCA nº 226 — Destinação do Imposto de Renda",
+      meta: "Conselho Municipal dos Direitos da Criança e do Adolescente · Sorocaba/SP",
+      badge: "CMDCA Nº 226",
+      url: "",
+      resumo:
+        "A Associação Beneficente Casa Arthur Sorocaba possui o Registro CMDCA nº 226 em Sorocaba/SP, habilitando pessoas físicas e jurídicas a transformarem parte do Imposto de Renda devido em esperança e acolhimento para crianças e adolescentes com doenças raras, sem custo adicional."
+    },
     {
       id: "cnpj",
       titulo: "Cadastro Nacional (CNPJ) & Dados Institucionais",
@@ -77,7 +80,7 @@ window.CASA_ARTHUR_CONFIG = {
       badge: "VERIFICADO",
       url: "",
       resumo:
-        "A Associação Beneficente Casa Arthur Sorocaba está regularmente constituída sob o CNPJ 62.630.051/0001-54, com sede física na Rua Lima, 88 — Jardim América, Sorocaba/SP, dedicada exclusivamente ao acolhimento e orientação gratuita de famílias de crianças e adolescentes com doenças raras."
+        "A Associação Beneficente Casa Arthur Sorocaba está regularmente constituída sob o CNPJ 62.630.051/0001-54, com sede física na Rua Lima, 88 — Jardim América, Sorocaba/SP, dedicada exclusivamente ao acolhimento, orientação e apoio gratuito a famílias de crianças e adolescentes com doenças raras."
     },
     {
       id: "separacao",
@@ -86,7 +89,7 @@ window.CASA_ARTHUR_CONFIG = {
       badge: "IMPORTANTE",
       url: "",
       resumo:
-        "Conforme comunicado oficial da diretoria, todas as atividades, doações e recursos destinados à manutenção da Associação Beneficente Casa Arthur Sorocaba são 100% independentes e mantidos em contas separadas da campanha de arrecadação para o tratamento individual do pequeno Arthur (arthursorocaba.com.br)."
+        "Todas as atividades, doações e recursos destinados à manutenção da Associação Beneficente Casa Arthur Sorocaba (CNPJ 62.630.051/0001-54) são 100% independentes e mantidos em contas separadas da campanha de arrecadação para o tratamento individual do pequeno Arthur (arthursorocaba.com.br)."
     },
     {
       id: "antigolpe",
@@ -96,15 +99,6 @@ window.CASA_ARTHUR_CONFIG = {
       url: "",
       resumo:
         "Nunca realize transferências para chaves PIX enviadas por perfis desconhecidos ou mensagens privadas não verificadas. Sempre confira se a titularidade corresponde à Associação Beneficente Casa Arthur Sorocaba (CNPJ 62.630.051/0001-54) e confirme dúvidas exclusivamente pelo WhatsApp oficial (15) 99100-0270 ou Instagram @casaarthursorocaba."
-    },
-    {
-      id: "relatorios",
-      titulo: "Relatórios de Atividades & Prestação de Contas",
-      meta: "Ciclo inicial · Inauguração Nov/2026",
-      badge: "EM BREVE",
-      url: "",
-      resumo:
-        "Inaugurada em 5 de novembro de 2026, a Casa Arthur Sorocaba disponibilizará nesta seção seus balancetes semestrais, relatórios de triagens realizadas e prestações de contas públicas. Assim que os PDFs estiverem prontos, basta vinculá-los no arquivo config.js."
     }
   ]
 };

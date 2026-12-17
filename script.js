@@ -180,7 +180,39 @@
   const donateDialog = document.getElementById("donate-dialog");
   const participateDialog = document.getElementById("participate-dialog");
   const infoDialog = document.getElementById("info-dialog");
-  [donateDialog, participateDialog, infoDialog].forEach(setupDialog);
+  const lightboxDialog = document.getElementById("lightbox-dialog");
+  [donateDialog, participateDialog, infoDialog, lightboxDialog].forEach(setupDialog);
+
+  /* Image Lightbox Viewer */
+  const lightboxImg = document.getElementById("lightbox-img");
+  const lightboxTitle = document.getElementById("lightbox-title");
+  const lightboxDownload = document.getElementById("lightbox-download");
+
+  const openLightbox = (src, title) => {
+    if (!lightboxDialog || !lightboxImg) return;
+    lightboxImg.src = src;
+    lightboxImg.alt = title || "Material oficial Casa Arthur Sorocaba";
+    if (lightboxTitle) lightboxTitle.textContent = title || "Material Oficial";
+    if (lightboxDownload) {
+      lightboxDownload.href = src;
+      lightboxDownload.download = src.split("/").pop() || "casa-arthur.jpg";
+    }
+    lightboxDialog.showModal();
+  };
+
+  document.querySelectorAll("[data-lightbox-src]").forEach((el) => {
+    el.addEventListener("click", () => {
+      openLightbox(el.dataset.lightboxSrc, el.dataset.lightboxTitle);
+    });
+    if (el.getAttribute("role") === "button") {
+      el.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openLightbox(el.dataset.lightboxSrc, el.dataset.lightboxTitle);
+        }
+      });
+    }
+  });
 
   /* Donation Modal */
   const openDonateModal = (customVal, customFreq, motivo) => {
