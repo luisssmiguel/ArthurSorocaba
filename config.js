@@ -65,15 +65,6 @@ window.CASA_ARTHUR_CONFIG = {
    */
   transparencia: [
     {
-      id: "cmdca",
-      titulo: "Registro CMDCA nº 226 — Destinação do Imposto de Renda",
-      meta: "Conselho Municipal dos Direitos da Criança e do Adolescente · Sorocaba/SP",
-      badge: "CMDCA Nº 226",
-      url: "",
-      resumo:
-        "A Associação Beneficente Casa Arthur Sorocaba possui o Registro CMDCA nº 226 em Sorocaba/SP, habilitando pessoas físicas e jurídicas a transformarem parte do Imposto de Renda devido em esperança e acolhimento para crianças e adolescentes com doenças raras, sem custo adicional."
-    },
-    {
       id: "cnpj",
       titulo: "Cadastro Nacional (CNPJ) & Dados Institucionais",
       meta: "Associação Beneficente · CNPJ 62.630.051/0001-54",
@@ -99,6 +90,15 @@ window.CASA_ARTHUR_CONFIG = {
       url: "",
       resumo:
         "Nunca realize transferências para chaves PIX enviadas por perfis desconhecidos ou mensagens privadas não verificadas. Sempre confira se a titularidade corresponde à Associação Beneficente Casa Arthur Sorocaba (CNPJ 62.630.051/0001-54) e confirme dúvidas exclusivamente pelo WhatsApp oficial (15) 99100-0270 ou Instagram @casaarthursorocaba."
+    },
+    {
+      id: "relatorios",
+      titulo: "Relatórios de Atividades & Prestação de Contas",
+      meta: "Ciclo inicial · Inauguração Nov/2026",
+      badge: "EM BREVE",
+      url: "",
+      resumo:
+        "Inaugurada em novembro de 2026, a Casa Arthur Sorocaba disponibilizará nesta seção seus balancetes semestrais, relatórios de triagens realizadas e prestações de contas públicas. Assim que os PDFs estiverem prontos, basta vinculá-los no arquivo config.js."
     }
   ]
 };
