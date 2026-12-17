@@ -590,7 +590,9 @@ h4 {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 16%;
+  object-position: left 24%;
+  transform: scale(1.3);
+  transform-origin: 0% 42%;
 }
 
 .hero-arch::after {
