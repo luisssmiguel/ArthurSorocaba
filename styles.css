@@ -2227,6 +2227,22 @@ dialog.modal-dialog::backdrop {
   .tab-stage {
     padding: 1.25rem;
   }
+  .hero-collage {
+    padding-bottom: 0;
+  }
+  .hero-float-card {
+    position: static;
+    left: auto;
+    bottom: auto;
+    width: 100%;
+    max-width: 440px;
+    margin-top: 0.9rem;
+  }
+  .hero-float-card span {
+    display: block;
+    margin-top: 0.2rem;
+    line-height: 1.35;
+  }
   .top-strip {
     display: none;
   }
